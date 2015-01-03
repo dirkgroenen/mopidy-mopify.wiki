@@ -1,0 +1,43 @@
+Mopify comes with so called services to create a complete music experience. 
+
+Services can be enabled and disabled by going to the Services page. This page will present you an overview with all available services. You can enable or disable a service by hovering over the image and clicking on the connect icon. 
+
+![](http://i.imgur.com/zNEDWeq.png)
+
+When a service has extra settings a gear icon will popup next to the enable/disable icon. Clicking on this icon will bring you to it's settings page.
+
+At the moment the following services are included:
+
+- [Spotify](#spotify)
+- [Taste Profile](#tasteprofile)
+
+###<a name="spotify"></a>Spotify
+The Spotify service will enable the following features: 
+- Featured playlists
+- New releases
+- Faster playlist loading
+- Personal playlist loading
+- Modifying playlists
+- Creating playlists
+
+After you enable the Spotify service you have to login. Mopify will try to open Spotify's login page. Most browsers block this popup (because it's activated without user interaction), so please make sure you allow popups. 
+
+After you have logged in Spotify will send you to the callback url; which is: ``` http://mopify.bitlabs.nl/auth/spotify/callback/ ```
+
+_Read [this page]() if you wan't to know more about the customized login procedure._
+If everything went well the popup will close itself and your account will show up at the bottom of the menu. 
+
+![](http://i.imgur.com/boO3Xo8.png)
+
+You now have access to the extra features.
+
+###<a name="tasteprofile"></a>Taste profile
+Taste Profile is an [Echonest service](http://the.echonest.com). This services keeps track of the songs you have listened to. This list is called a Taste Profile and can be used to create personal music recommendations. Those recommendations can be viewed at the 'Browse' page. This Taste Profile is completely anonymous and can always be deleted via the service's settings page.
+
+The Taste Profile service will enable the following features: 
+- Get recommendations based on the songs you've listened
+- Start a station from based on the songs you've listened
+
+_Note: Songs can only be saved to your Taste Profile when Mopify is opened._
+
+You only have to enable the service if you wan't to use it. After to enable the service it will create a profile and start keeping track of the songs you're listening. 
