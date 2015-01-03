@@ -1,5 +1,3 @@
-![](http://i.imgur.com/LQGDNkg.png)
-
 After you installed Mopify you can use a modern browser (like Firefox or Chrome) to open it (Using your server IP and Mopidy port. For example: http://192.168.1.2:6680/mopify/. 
 
 It's recommended to go to the Settings page first. Here you can change the Mopidy IP and port as well as some other settings used for localization.
