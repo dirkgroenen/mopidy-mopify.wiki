@@ -32,7 +32,7 @@ If everything went well the popup will close itself and your account will show u
 You now have access to the extra features.
 
 ###<a name="tasteprofile"></a>Taste profile
-Taste Profile is an [Echonest service](http://the.echonest.com). This services keeps track of the songs you have listened to. This list is called a Taste Profile and can be used to create personal music recommendations. Those recommendations can be viewed at the 'Browse' page. This Taste Profile is completely anonymous and can always be deleted via the service's settings page.
+Taste Profile is an [Echonest service](http://the.echonest.com). This services keeps track of the songs you have listened to. This list is called a Taste Profile and can be used to create personal music recommendations. Those recommendations can be viewed at the 'Browse' page.
 
 The Taste Profile service will enable the following features: 
 - Get recommendations based on the songs you've listened
@@ -40,4 +40,10 @@ The Taste Profile service will enable the following features:
 
 _Note: Songs can only be saved to your Taste Profile when Mopify is opened._
 
-You only have to enable the service if you wan't to use it. After to enable the service it will create a profile and start keeping track of the songs you're listening. 
+You only have to enable the service if you wan't to use it. After you've enabled the service it will create a profile and start keeping track of the songs you're listening. 
+
+**Delete**
+
+Taste Profile is completely anonymous and can always be deleted via the service's settings page. You can open this page by clicking on the service's gear icon on the Service page. 
+
+![](http://i.imgur.com/Jrsav4s.png)
