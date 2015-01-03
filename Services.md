@@ -31,6 +31,8 @@ If everything went well the popup will close itself and your account will show u
 
 You now have access to the extra features.
 
+Note that from the moment you've enabled the Spotify service 'Playlists' will return the playlists from the connected Spotify account instead of the configured Spotify account in Mopidy.
+
 ###<a name="tasteprofile"></a>Taste profile
 Taste Profile is an [Echonest service](http://the.echonest.com). This services keeps track of the songs you have listened to. This list is called a Taste Profile and can be used to create personal music recommendations. Those recommendations can be viewed at the 'Browse' page.
 
