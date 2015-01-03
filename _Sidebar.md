@@ -1,5 +1,4 @@
 * [Installation](https://github.com/dirkgroenen/mopidy-mopify/wiki/Installation)
 * [Getting Started](https://github.com/dirkgroenen/mopidy-mopify/wiki/Getting-started)
  * [Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
-    * [Spotify](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services#spotify)
-    * [Taste Profile](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services#tasteprofile)
+ * [Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Stations)
