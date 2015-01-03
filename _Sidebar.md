@@ -5,3 +5,6 @@
 
 ###Customized Authentication
 * [Spotify Authentication](https://github.com/dirkgroenen/mopidy-mopify/wiki/Customized-Spotify-Authentication)
+
+###Cross origin requests
+* [POST requests](https://github.com/dirkgroenen/mopidy-mopify/wiki/Cross-Origin-POST-Requests)
