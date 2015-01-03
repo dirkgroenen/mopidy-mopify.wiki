@@ -11,3 +11,6 @@ Mopify will notifie you when a new version is available. To update Mopify to it'
 ```
 sudo pip install --upgrade Mopidy-Mopify
 ```
+
+***
+[Go the the next page: Getting started](https://github.com/dirkgroenen/mopidy-mopify/wiki/Getting-Started)
