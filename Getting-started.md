@@ -3,3 +3,5 @@ After you installed Mopify you can use a modern browser (like Firefox or Chrome)
 It's recommended to go to the Settings page first. Here you can change the Mopidy IP and port as well as some other settings used for localization.
 
 _You have to reload the webpage after you have changed the Mopidy IP and port settings._
+
+![](http://i.imgur.com/LQGDNkg.png)
