@@ -3,5 +3,5 @@
  * [Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
  * [Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Stations)
 
-###API Authentication
-* [Customized Spotify Authentication](https://github.com/dirkgroenen/mopidy-mopify/wiki/Customized-Spotify-Authentication)
+###Customized Authentication
+* [Spotify Authentication](https://github.com/dirkgroenen/mopidy-mopify/wiki/Customized-Spotify-Authentication)
