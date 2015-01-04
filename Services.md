@@ -24,7 +24,7 @@ After you enable the Spotify service you have to login. Mopify will try to open 
 
 After you have logged in Spotify will send you to the callback url; which is: ``` http://mopify.bitlabs.nl/auth/spotify/callback/ ```
 
-_Read [this page]() if you wan't to know more about the customized login procedure._
+_Read [this page](https://github.com/dirkgroenen/mopidy-mopify/wiki/Customized-Spotify-Authentication) if you wan't to know more about the customized login procedure._
 If everything went well the popup will close itself and your account will show up at the bottom of the menu. 
 
 ![](http://i.imgur.com/boO3Xo8.png)
