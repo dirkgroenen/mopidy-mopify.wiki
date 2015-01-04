@@ -8,3 +8,6 @@
 
 ###Cross origin requests
 * [POST requests](https://github.com/dirkgroenen/mopidy-mopify/wiki/Cross-Origin-POST-Requests)
+
+***
+[Go the the next page: Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/services)
