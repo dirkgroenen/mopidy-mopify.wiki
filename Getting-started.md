@@ -10,4 +10,4 @@ If Mopify has no connection with Mopidy it will show **No Connection - Mopidy** 
 
 
 ***
-[Go the the next page: Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
+[Go the the next page: Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
