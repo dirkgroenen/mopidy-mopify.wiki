@@ -7,3 +7,7 @@ _You have to reload the webpage after you have changed the Mopidy IP and port se
 If Mopify has no connection with Mopidy it will show **No Connection - Mopidy** in the player.
 
 ![](http://i.imgur.com/Alkb5md.png)
+
+
+***
+[Go the the next page: Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
