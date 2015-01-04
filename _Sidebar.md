@@ -1,3 +1,5 @@
+***
+
 * [Installation](https://github.com/dirkgroenen/mopidy-mopify/wiki/Installation)
 * [Getting Started](https://github.com/dirkgroenen/mopidy-mopify/wiki/Getting-started)
  * [Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
