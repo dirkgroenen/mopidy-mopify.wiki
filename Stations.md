@@ -29,4 +29,4 @@ The stations page contains all the stations you've created in the past. Hovering
 It's also possible to start a new station by clicking on the 'Start Station' button in the right upper corner. 
 
 ***
-[Go the the next page: Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Shortcuts)
+[Go the the next page: Shortcuts](https://github.com/dirkgroenen/mopidy-mopify/wiki/Shortcuts)
