@@ -27,3 +27,6 @@ Stations already has it's own page. You can find this page in the menu.
 The stations page contains all the stations you've created in the past. Hovering over one of those stations will show an icon to restart the station. 
 
 It's also possible to start a new station by clicking on the 'Start Station' button in the right upper corner. 
+
+***
+[Go the the next page: Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Shortcuts)
