@@ -4,6 +4,7 @@
 * [Getting Started](https://github.com/dirkgroenen/mopidy-mopify/wiki/Getting-started)
  * [Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
  * [Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Stations)
+ * [Shortcuts](https://github.com/dirkgroenen/mopidy-mopify/wiki/Shortcuts)
 
 ***
 ###Customized Authentication
