@@ -1,4 +1,4 @@
-Since version 1.2.3 the player can be controlled using shortcuts. At the moment the following shortcuts have been integrated: 
+As of version 1.2.3 the player can be controlled using shortcuts. At the moment the following shortcuts have been integrated: 
 
 * ```CTRL+RIGHT``` Play next track
 * ```CTRL+LEFT```  Play previous track
