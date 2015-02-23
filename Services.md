@@ -10,6 +10,7 @@ At the moment the following services are included:
 
 - [Spotify](#spotify)
 - [Taste Profile](#tasteprofile)
+- [Sync](#sync)
 
 ###<a name="spotify"></a>Spotify
 The Spotify service will enable the following features: 
@@ -49,6 +50,9 @@ You only have to enable the service if you wan't to use it. After you've enabled
 Taste Profile is completely anonymous and can always be deleted via the service's settings page. You can open this page by clicking on the service's gear icon on the Service page. 
 
 ![](http://i.imgur.com/Jrsav4s.png)
+
+###<a name="sync"></a>Sync
+TODO: Write this section.
 
 ***
 [Go the the next page: Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Stations)
