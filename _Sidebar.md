@@ -5,6 +5,7 @@
  * [Services](https://github.com/dirkgroenen/mopidy-mopify/wiki/Services)
  * [Stations](https://github.com/dirkgroenen/mopidy-mopify/wiki/Stations)
  * [Shortcuts](https://github.com/dirkgroenen/mopidy-mopify/wiki/Shortcuts)
+ * [Queue manager](https://github.com/dirkgroenen/mopidy-mopify/wiki/Queuemanager)
 
 ***
 ###Customized Authentication

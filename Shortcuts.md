@@ -10,3 +10,6 @@ As of version 1.2.3 the player can be controlled using shortcuts. At the moment 
 * ```?```          Open/Hide the cheatsheet
 
 ![http://i.imgur.com/BKKdfj4.png](http://i.imgur.com/BKKdfj4.png)
+
+***
+[Go the the next page: Queue Manager](https://github.com/dirkgroenen/mopidy-mopify/wiki/Queuemanager)
