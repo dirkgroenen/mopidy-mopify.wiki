@@ -12,7 +12,7 @@ At the moment the following services are included:
 - [Taste Profile](#tasteprofile)
 - [Sync](#sync)
 
-###<a name="spotify"></a>Spotify
+### <a name="spotify"></a>Spotify
 The Spotify service will enable the following features: 
 - Featured playlists
 - New releases
@@ -34,7 +34,7 @@ You now have access to the extra features.
 
 Note that from the moment you've enabled the Spotify service 'Playlists' will return the playlists from the connected Spotify account instead of the configured Spotify account in Mopidy.
 
-###<a name="tasteprofile"></a>Taste profile
+### <a name="tasteprofile"></a>Taste profile
 Taste Profile is an [Echonest service](http://the.echonest.com). This services keeps track of the songs you have listened to. This list is called a Taste Profile and can be used to create personal music recommendations. Those recommendations can be viewed at the 'Browse' page.
 
 The Taste Profile service will enable the following features: 
@@ -51,7 +51,7 @@ Taste Profile is completely anonymous and can always be deleted via the service'
 
 ![](http://i.imgur.com/Jrsav4s.png)
 
-###<a name="sync"></a>Sync
+### <a name="sync"></a>Sync
 With the Sync service you can synchronize multiple Mopify clients within you network so they use the same authentication tokens and settings. All sync data will be saved on your own Mopidy server. At the moment the following services can be synchronized: 
 
 - Spotify authentication tokens
