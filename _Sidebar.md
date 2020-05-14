@@ -8,9 +8,9 @@
  * [Queue manager](https://github.com/dirkgroenen/mopidy-mopify/wiki/Queuemanager)
 
 ***
-###Customized Authentication
+### Customized Authentication
 * [Spotify Authentication](https://github.com/dirkgroenen/mopidy-mopify/wiki/Customized-Spotify-Authentication)
 
 ***
-###Cross origin requests
+### Cross origin requests
 * [POST requests](https://github.com/dirkgroenen/mopidy-mopify/wiki/Cross-Origin-POST-Requests)
